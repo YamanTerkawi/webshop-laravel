@@ -30,3 +30,10 @@ yarn-error.log
 /.mcp.json
 test_output.txt
 test_output_utf8.txt
+.claude/
+.gemini/
+.mcp.json
+CLAUDE.md
+GEMINI.md
+AGENTS.md
+boost.json
